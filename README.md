@@ -26,6 +26,14 @@ Full-stack engineer. Interfaces, APIs, data, AI pipelines and production operati
   <a href="mailto:1798456934@qq.com"><img src="https://img.shields.io/badge/Email-1798456934%40qq.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+## 开源贡献精选 · Selected contributions
+
+| 已合并的 PR · Merged PR | 改动 · What changed |
+| --- | --- |
+| [Multer #1458](https://github.com/expressjs/multer/pull/1458) | 新增 `flush` 选项，允许上传完成前先把文件写入磁盘。<br>Added an option to wait for `fsync` before reporting an upload as complete. |
+| [Vue Vben Admin #8474](https://github.com/vbenjs/vue-vben-admin/pull/8474) | 切换页面时隐藏缓存页的抽屉，保留未保存的草稿。<br>Hid drawers on inactive cached pages while keeping unsaved drafts intact. |
+| [BookPort #19](https://github.com/crisptech/bookport/pull/19) | 导出 ODT 时保留段落的居中、右对齐和两端对齐。<br>Preserved centered, right-aligned and justified paragraphs in ODT exports. |
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kilisamemarisaaa/kilisamemarisaaa/output/github-contribution-grid-snake-dark.svg" />
